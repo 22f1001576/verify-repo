@@ -9,8 +9,8 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - name: marker-1484f01b
-        run: echo "marker=1484f01b"
+      - name: marker-189d2100
+        run: echo "marker=189d2100"
 
       - name: Compute hash chain
         env:
@@ -23,5 +23,5 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: verify-hash-1484f01b
+          name: verify-hash-189d2100
           path: verify_hash.txt
